@@ -1,0 +1,7 @@
+- name: debug
+  hosts: local
+  connection: local # no need of username and password
+  tasks:
+  - name: print
+    ansible.builtin.debug:
+      msg: "Hello Ansible!!"
